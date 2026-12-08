@@ -155,67 +155,148 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "EducationalOrganization",
-  "name": "Digital Lush Learning",
-  "alternateName": "Iliyas Khan - Digital Marketing Trainer In Agra - Digital Lush",
-  "url": "https://iliyaskhanseo.github.io/digitallushlearning/",
-  "telephone": "+91-9557746458",
-  "email": "digitallush2025@gmail.com",
-  "founder": {
-    "@type": "Person",
-    "name": "Iliyas Khan",
-    "jobTitle": "Digital Marketing Trainer"
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Trans Yamuna Colony Phase-2, Rambagh",
-    "addressLocality": "Agra",
-    "addressRegion": "Uttar Pradesh",
-    "postalCode": "282006",
-    "addressCountry": "IN"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "bestRating": "5",
-    "ratingCount": "120"
-  },
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Digital Marketing Courses in Agra",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Course",
-          "name": "Starter Digital Marketing Module (SEO / SMM / Graphic Design)",
-          "description": "1 Month practical module with 1 live project and certificate."
-        },
-        "price": "3749",
-        "priceCurrency": "INR"
+  "@graph": [
+    {
+      "@type": ["EducationalOrganization", "LocalBusiness"],
+      "@id": "https://iliyaskhanseo.github.io/digitallushlearning/#institute",
+      "name": "Digital Lush - Digital Marketing Institute & Coaching Center In Agra",
+      "alternateName": [
+        "Digital Lush",
+        "Digital Lush Learning",
+        "Digital Marketing Institute In Agra - Digital Marketing Trainer In Agra - Digital Lush"
+      ],
+      "url": "https://iliyaskhanseo.github.io/digitallushlearning/",
+      "logo": "https://iliyaskhanseo.github.io/digitallushlearning/assets/logo.png",
+      "image": "https://iliyaskhanseo.github.io/digitallushlearning/assets/hero-banner.jpg",
+      "description": "Digital Lush is a practical digital marketing institute and coaching center in Agra led by Iliyas Khan. Offering hands-on training in SEO, Social Media Marketing, Google Ads, Web Design, Graphic Design, and AI Tools with live projects and placement assistance.",
+      "telephone": "+919557746458",
+      "email": "digitallush2025@gmail.com",
+      "priceRange": "₹3749 - ₹10799",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "G-556 Trans Yamuna Colony, Phase-2, Rambagh",
+        "addressLocality": "Agra",
+        "addressRegion": "Uttar Pradesh",
+        "postalCode": "282006",
+        "addressCountry": "IN"
       },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Course",
-          "name": "Core Digital Marketing Course (SEO + SMM + Website Design + AI Tools)",
-          "description": "2 Months practical course with 3 live projects and mock interview."
-        },
-        "price": "6999",
-        "priceCurrency": "INR"
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 27.2059372,
+        "longitude": 78.0575452
       },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Course",
-          "name": "Advanced+ Complete Digital Marketing Course in Agra",
-          "description": "3 Months complete mastery across all 6 modules with 5+ live projects, portfolio website, and 100% placement assistance."
+      "hasMap": "https://maps.google.com/maps?cid=17324935884518230173",
+      "sameAs": [
+        "https://maps.google.com/maps?cid=17324935884518230173",
+        "https://www.google.com/maps/place/?cid=17324935884518230173"
+      ],
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Agra"
         },
-        "price": "10799",
-        "priceCurrency": "INR"
+        {
+          "@type": "Place",
+          "name": "Trans Yamuna Colony"
+        },
+        {
+          "@type": "Place",
+          "name": "Rambagh"
+        },
+        {
+          "@type": "Place",
+          "name": "Kamla Nagar"
+        },
+        {
+          "@type": "Place",
+          "name": "Sanjay Place"
+        },
+        {
+          "@type": "Place",
+          "name": "Dayal Bagh"
+        },
+        {
+          "@type": "Place",
+          "name": "Khandari"
+        }
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Iliyas Khan",
+        "jobTitle": "Digital Marketing Trainer & Consultant",
+        "url": "https://iliyaskhanseo.github.io/digitallushlearning/#about",
+        "sameAs": [
+          "https://www.linkedin.com/in/iliyaskhanseo"
+        ]
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "09:00",
+          "closes": "19:00"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital Marketing Courses in Agra",
+        "itemListElement": [
+          {
+            "@type": "Course",
+            "name": "Starter Digital Marketing Module",
+            "description": "Choose any 1 module: SEO, Social Media, or Graphic Design with live projects and certification.",
+            "provider": {
+              "@id": "https://iliyaskhanseo.github.io/digitallushlearning/#institute"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "3749",
+              "priceCurrency": "INR",
+              "availability": "https://schema.org/InStock",
+              "validFrom": "2026-01-01"
+            }
+          },
+          {
+            "@type": "Course",
+            "name": "Core Digital Marketing Course",
+            "description": "Comprehensive training covering SEO, Social Media Marketing, Website Design, and AI Tools with 3 live projects.",
+            "provider": {
+              "@id": "https://iliyaskhanseo.github.io/digitallushlearning/#institute"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "6999",
+              "priceCurrency": "INR",
+              "availability": "https://schema.org/InStock",
+              "validFrom": "2026-01-01"
+            }
+          },
+          {
+            "@type": "Course",
+            "name": "Advanced+ Digital Marketing Masterclass",
+            "description": "Complete 6-module program including SEO, SMM, Web Design, Graphic Design, AI Tools, 5+ live projects, portfolio building, and 100% placement support.",
+            "provider": {
+              "@id": "https://iliyaskhanseo.github.io/digitallushlearning/#institute"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "10799",
+              "priceCurrency": "INR",
+              "availability": "https://schema.org/InStock",
+              "validFrom": "2026-01-01"
+            }
+          }
+        ]
       }
-    ]
-  }
+    }
+  ]
 }
 </script>
 </head>
